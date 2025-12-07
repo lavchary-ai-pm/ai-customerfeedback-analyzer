@@ -1,0 +1,51 @@
+id,source,feedback,rating,date
+1,NPS Survey,"Love this product! The dashboard is intuitive and saves me hours every week. Best PM tool I've used.",9,2024-11-15
+2,Support Ticket,"App crashes every time I try to export reports to PDF. This is blocking my weekly executive presentation. URGENT.",1,2024-11-18
+3,App Store Review,"Decent app but way too many clicks to create a simple task. The UX needs work. Also why can't I bulk edit?",3,2024-11-10
+4,NPS Survey,"The new calendar view is fantastic! Finally can see my whole sprint at a glance.",8,2024-11-20
+5,Support Ticket,"Cannot login since yesterday. Getting error 500. I have a client demo in 2 hours please help!!!",1,2024-11-22
+6,App Store Review,"Dark mode please! My eyes hurt after using this for long sessions. Otherwise great product.",4,2024-11-08
+7,NPS Survey,"Meh. It's okay but nothing special. Switched from Asana and honestly miss some features.",5,2024-11-12
+8,Support Ticket,"The Slack integration stopped working after your last update. No notifications coming through anymore.",2,2024-11-19
+9,App Store Review,"This app has transformed how our team works. The automation features are game-changing!",5,2024-11-14
+10,NPS Survey,"Would be perfect if you added time tracking. Currently using a separate app for that.",7,2024-11-16
+11,Support Ticket,"Billing issue - was charged twice this month. Need refund ASAP.",1,2024-11-21
+12,App Store Review,"Buggy mess. Lost all my data after the last update. Considering switching to Monday.com",1,2024-11-17
+13,NPS Survey,"Great for small teams but starts to break down with 50+ users. Performance gets really slow.",6,2024-11-11
+14,Support Ticket,"How do I add custom fields to my project? Can't find this option anywhere in settings.",3,2024-11-20
+15,App Store Review,"Finally an app that gets PM right! The roadmap feature alone is worth the subscription.",5,2024-11-13
+16,NPS Survey,"Your mobile app is terrible compared to desktop. Can barely do anything on my phone.",3,2024-11-09
+17,Support Ticket,"API rate limits are too strict. We're building an integration and keep getting blocked.",2,2024-11-18
+18,App Store Review,"Good but expensive. Hard to justify the cost for a small startup like us.",3,2024-11-15
+19,NPS Survey,"The AI summary feature is surprisingly useful. Saves me time writing status updates.",9,2024-11-22
+20,Support Ticket,"Keyboard shortcuts don't work on Firefox. Only Chrome seems to be supported.",2,2024-11-16
+21,App Store Review,"Wish there was a way to set recurring tasks. Basic feature that's missing.",3,2024-11-12
+22,NPS Survey,"Customer support is amazing. Had an issue and they resolved it within an hour.",10,2024-11-19
+23,Support Ticket,"Getting 'storage limit exceeded' but I'm on the unlimited plan. Please investigate.",2,2024-11-21
+24,App Store Review,"The Gantt chart is beautiful but can't export it. Need this for client presentations.",4,2024-11-14
+25,NPS Survey,"Onboarding was confusing. Took our team 2 weeks to figure out the basic workflow.",4,2024-11-10
+26,Support Ticket,"CRITICAL: All our project data is showing as 'undefined'. Multiple users affected. This is a production emergency!",1,2024-11-22
+27,App Store Review,"Solid 4 stars. Does what it promises. Would love to see Jira import functionality.",4,2024-11-17
+28,NPS Survey,"The reporting is too basic. Need more customization options for executive dashboards.",5,2024-11-13
+29,Support Ticket,"Can you add SSO support for Okta? We can't adopt company-wide without this.",3,2024-11-15
+30,App Store Review,"Crashed 3 times today alone. Very frustrating when you're in the middle of sprint planning.",2,2024-11-20
+31,NPS Survey,"Perfect for our agency. The client portal feature is exactly what we needed.",9,2024-11-18
+32,Support Ticket,"File upload not working. Stuck at 99% every time. Tried multiple browsers.",2,2024-11-19
+33,App Store Review,"The templates are a great starting point. Saved us tons of setup time.",5,2024-11-11
+34,NPS Survey,"Too many notifications. Even after adjusting settings I get spammed with emails.",4,2024-11-16
+35,Support Ticket,"Where did my archived projects go? Can't find them after the UI update.",2,2024-11-20
+36,App Store Review,"Needs offline mode. Useless when traveling without wifi.",3,2024-11-14
+37,NPS Survey,"Absolutely recommend! Helped us ship 40% faster since adopting it.",10,2024-11-21
+38,Support Ticket,"The new pricing is outrageous. We're a nonprofit and can't afford the 3x increase.",1,2024-11-17
+39,App Store Review,"Integration with Google Calendar is broken. Events don't sync properly.",2,2024-11-19
+40,NPS Survey,"Good product but the learning curve is steep. More tutorials would help.",6,2024-11-12
+41,Support Ticket,"Password reset email never arrives. Checked spam folder. Locked out of my account.",1,2024-11-22
+42,App Store Review,"Love the kanban board but wish I could customize the column colors.",4,2024-11-15
+43,NPS Survey,"The search function is terrible. Can never find old tasks or comments.",3,2024-11-18
+44,Support Ticket,"Is there a way to merge duplicate contacts? We have a huge mess in our database.",3,2024-11-16
+45,App Store Review,"This vs Notion - this wins for project management specifically. Notion better for docs.",4,2024-11-13
+46,NPS Survey,"Your competitor has AI task prioritization. When are you adding this?",5,2024-11-20
+47,Support Ticket,"GDPR compliance question - where is our data stored? Need this for audit.",3,2024-11-14
+48,App Store Review,"The dependency tracking saved our launch. Could see blockers before they became problems.",5,2024-11-17
+49,NPS Survey,"Disappointed with the lack of updates lately. Feels like development has stalled.",4,2024-11-11
+50,Support Ticket,"Team member permissions are confusing. Someone accidentally deleted our entire Q4 roadmap.",1,2024-11-21
